@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>《友善小镇》第十三版分镜</title>
+  <link rel="stylesheet" href="v13.css">
+  <script defer src="film-store.js"></script>
+  <script defer src="v13-board.js"></script>
+  <script defer src="v13.js"></script>
+</head>
+<body>
+  <header id="bar">
+    <h1>友善小镇</h1>
+    <strong>第十三版分镜</strong>
+    <nav aria-label="相关资料">
+      <a href="assets/scenes_v13/places.png" target="_blank" rel="noopener">场景图</a>
+      <a href="prompts.html#shot/1">提示词与素材</a>
+<a href="prompts.html#assets/cast">素材图</a>
+      <a href="index.html#film">动态成片</a>
+      <a href="static13.html">静态分镜</a>
+    </nav>
+  </header>
+  <div class="layout">
+    <aside>
+      <div class="overview">
+        <span id="count"></span>
+        <span id="status" role="status"></span>
+      </div>
+      <nav id="scenes" aria-label="选择场次"></nav>
+    </aside>
+    <main id="board">
+      <p role="alert">分镜资料还没载入，请稍后刷新。</p>
+    </main>
+  </div>
+  <dialog id="viewer" aria-label="放大分镜">
+    <img id="large" alt="">
+    <div class="controls">
+      <button id="prev">上一张</button>
+      <span id="caption" aria-live="polite"></span>
+      <button id="next">下一张</button>
+      <button id="close" autofocus>关闭</button>
+    </div>
+  </dialog>
+</body>
+</html>

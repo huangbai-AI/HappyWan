@@ -98,3 +98,4 @@ td select,td input{padding:8px 5px}
 .shot .line span{min-width:0}
 #info .line{flex-wrap:wrap}
 @media(max-width:580px){article{height:auto;min-height:0}#screen{aspect-ratio:4/3;flex:auto}}
+.title .trial{color:inherit;font-size:12px;text-underline-offset:3px;white-space:nowrap}

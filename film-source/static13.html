@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>《友善小镇》第十三版静态分镜</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="film.css" />
+</head>
+<body class="watching">
+<header class="topbar"><h1>友善小镇</h1>
+<nav class="tabs" aria-label="审片">
+<a href="index.html#film">第十一版成片</a>
+<a href="static13.html" aria-current="page">第十三版静态分镜</a>
+<a href="v13.html">逐镜审阅</a>
+<a href="prompts.html#shot/1">提示词与素材</a>
+<a href="prompts.html#assets/cast">素材图</a>
+</nav></header>
+<div class="workspace"><aside><p>场次 <span>时间</span></p><nav id="scene-nav"></nav></aside><main class="main-wrap">
+<section id="film-view" aria-label="成片审阅">
+        <p id="film-error" role="alert">正在读取成片…</p>
+        <div id="film-layout" hidden>
+          <div class="screen-column">
+            <header class="film-bar">
+              <h2 id="film-title"></h2>
+              <a id="shot-prompt" href="prompts.html#shot/1" target="_blank" rel="noopener">本镜提示词 ↗</a>
+              <a id="film-source" target="_blank" rel="noopener"></a>
+            </header>
+            <video id="film-player" playsinline controls preload="auto" aria-label="友善小镇 第十三版静态分镜"></video>
+            <div class="film-bar film-transport">
+              <button id="film-toggle" class="btn btn-ghost">播放</button>
+              <time id="film-time"></time>
+              <button class="btn-mini" id="film-back">上一帧</button>
+              <button class="btn-mini" id="film-next">下一帧</button>
+              <button id="film-mark" class="btn btn-primary" title="按 M 标记，播放不中断">标记此刻</button>
+            </div>
+            <form id="film-form">
+              <div class="film-bar">
+                <strong id="film-anchor"></strong>
+                <select id="film-quote" aria-label="关联台词"></select>
+              </div>
+              <textarea id="film-text" rows="2" aria-label="评论" placeholder="写下评论，开始输入时自动记下时间和台词…" required></textarea>
+              <div class="film-bar">
+                <span id="film-status" role="status"></span>
+                <button type="button" class="btn btn-ghost" id="film-cancel" hidden>取消</button>
+                <button class="btn btn-primary" id="film-submit" title="⌘ / Ctrl + 回车" disabled>保存评论</button>
+              </div>
+            </form>
+          </div>
+          <div class="film-side">
+            <header class="film-bar">
+              <button id="show-lines" aria-pressed="true">台词</button>
+              <button id="show-notes" aria-pressed="false">评论 <span id="film-count">0</span></button>
+              <button id="film-follow" class="btn-mini" aria-pressed="true">跟随播放</button>
+            </header>
+            <div id="film-lines"></div>
+            <div id="film-notes" hidden></div>
+          </div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+<script src="film-13.js"></script>
+<script src="film-store.js"></script>
+<script src="film.js"></script>
+<script>const bar=document.querySelector('.topbar');const fitBar=()=>document.documentElement.style.setProperty('--topbar-h',bar.offsetHeight+'px'); fitBar(); new ResizeObserver(fitBar).observe(bar); const openFilm=()=>filmReview.open(Number(location.hash.split("/")[2])); addEventListener("hashchange",openFilm); openFilm();</script>
+</body></html>

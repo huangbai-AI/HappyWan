@@ -42,6 +42,7 @@ function save(){
 }
 // 简易静态服务不一定支持按字节读取。把媒体读入本地后，浏览器即可自由定位。
 async function mediaUrl(element,type){
+  if(location.protocol==='file:') return element.dataset.file;
   const response=await fetch(element.dataset.file,{credentials:'omit'});
   if(!response.ok) throw Error();
   const data=await response.blob();
@@ -259,9 +260,8 @@ function renderTable(){
   });
 }
 async function init(){
-  const res=await fetch('tutorial.json',{credentials:'omit'});
-  if(!res.ok) throw Error();
-  shots=await res.json();
+  shots=window.tutorialTimeline;
+  if(!Array.isArray(shots)||!shots.length) throw Error('缺少分镜表');
   state={records:{},drafts:{}};
   try{
     const saved=JSON.parse(localStorage.getItem(KEY));
@@ -331,6 +331,6 @@ async function init(){
   switchTab(0);
 }
 init().catch(()=>{
-  $('#error').textContent='未能读取教程。请先解压完整资料包，从包的根目录启动本地服务，再刷新本页。';
+  $('#error').textContent='未能读取教程。请把仓库完整解压，保留 outputs 和 tutorial 的目录结构，再打开本页。';
   $('#error').hidden=false;
 });

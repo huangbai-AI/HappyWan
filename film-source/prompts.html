@@ -1,18 +1,17 @@
 <!doctype html><html lang="zh-CN"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>友善小镇 · 逐镜生成记录</title>
-<link rel="stylesheet" href="prompts.css">
-<script defer src="docs/happywan_v13/generation.js"></script><script defer src="prompts.js"></script>
+<title>友善小镇 · 视频提示词与素材</title>
+<link rel="stylesheet" href="docs/video_prompts/video.css">
+<script defer src="docs/video_prompts/records.js"></script><script defer src="docs/video_prompts/video.js"></script>
 </head><body>
-<header><a class="brand" href="prompts.html">友善小镇</a><b>生成记录</b>
-<nav id="modes"></nav><a href="build_cinema_v13s/film.mp4">静态分镜 ↗</a><a href="guiling_cinema_v11.mp4">动态成片 ↗</a></header>
-<div id="missing" hidden>媒体尚未加载。请将短片媒体包按原目录解压到本页所在文件夹，再刷新页面。提示词可直接阅读和复制。</div>
-<div id="wrap"><aside><p id="stats"></p><nav id="chapters" aria-label="场次"></nav></aside>
+<header><a class="brand" href="index.html#film">友善小镇</a><nav id="modes" aria-label="工作台"><a id="record-tab" href="#S01">视频提示词与素材</a><a id="gallery-tab" href="#assets/cast">素材图</a></nav><a href="generation.html">生图提示词</a><a href="index.html#film">动态成片 ↗</a><a href="v13.html">第十三版分镜</a></header>
+<div id="wrap"><aside><p id="stats">直出视频</p><nav id="chapters" aria-label="直出视频"></nav></aside>
 <main>
-<div class="bar"><h1 id="heading"></h1><nav id="pager" aria-label="翻镜"></nav></div>
-<nav id="rail" aria-label="本场镜号"></nav>
+<div class="bar heading"><h1 id="heading"></h1><nav id="pager" aria-label="切换视频"></nav></div>
 <div id="parts"></div>
-<div id="cols"><section id="result"></section><section id="input"></section></div>
+<section id="input" aria-label="全部输入素材"></section>
+<section id="timeline" aria-label="分镜与视频提示词"></section>
 </main></div>
+<section id="gallery" aria-label="素材图" hidden></section>
 <dialog><img alt=""><div class="bar"><span></span><a target="_blank" rel="noopener">打开原图 ↗</a><button autofocus>关闭</button></div></dialog>
 </body></html>
