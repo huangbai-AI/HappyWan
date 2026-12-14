@@ -1,0 +1,538 @@
+[
+  {
+    "path": "film-source/assets/credits_v8/end.png",
+    "uses": 1
+  },
+  {
+    "path": "film-source/review_v11/original/01.mp4",
+    "uses": 3
+  },
+  {
+    "path": "film-source/review_v11/original/01b.mp4",
+    "uses": 3
+  },
+  {
+    "path": "film-source/review_v11/original/02.mp4",
+    "uses": 1
+  },
+  {
+    "path": "film-source/review_v11/original/04.mp4",
+    "uses": 5
+  },
+  {
+    "path": "film-source/review_v11/original/05.mp4",
+    "uses": 2
+  },
+  {
+    "path": "film-source/review_v11/original/06.mp4",
+    "uses": 2
+  },
+  {
+    "path": "film-source/review_v11/original/07c.mp4",
+    "uses": 1
+  },
+  {
+    "path": "film-source/review_v11/original/12.mp4",
+    "uses": 2
+  },
+  {
+    "path": "outputs/HappyWan口播/分句/001_嘿嘿别怕刚才那部悬疑.mp4",
+    "uses": 1
+  },
+  {
+    "path": "outputs/HappyWan口播/分句/002_能让你看到这里还不划.mp4",
+    "uses": 2
+  },
+  {
+    "path": "outputs/HappyWan口播/分句/003_那肯定不只是因为画面.mp4",
+    "uses": 1
+  },
+  {
+    "path": "outputs/HappyWan口播/分句/004_更重要的是故事本身足.mp4",
+    "uses": 1
+  },
+  {
+    "path": "outputs/HappyWan口播/分句/005_所以想让AI拍得像电.mp4",
+    "uses": 1
+  },
+  {
+    "path": "outputs/HappyWan口播/分句/006_关键就三件事设定不穿.mp4",
+    "uses": 2
+  },
+  {
+    "path": "outputs/HappyWan口播/分句/007_我是黄白一个很会玩A.mp4",
+    "uses": 1
+  },
+  {
+    "path": "outputs/HappyWan口播/分句/008_老规矩本期视频的提示.mp4",
+    "uses": 1
+  },
+  {
+    "path": "outputs/HappyWan口播/分句/009_想拍一部完整的短片从.mp4",
+    "uses": 1
+  },
+  {
+    "path": "outputs/HappyWan口播/分句/010_加起来至少会有几十个.mp4",
+    "uses": 1
+  },
+  {
+    "path": "outputs/HappyWan口播/分句/011_以前用AI拍这种人多.mp4",
+    "uses": 1
+  },
+  {
+    "path": "outputs/HappyWan口播/分句/012_路人全在瞎忙活.mp4",
+    "uses": 1
+  },
+  {
+    "path": "outputs/HappyWan口播/分句/013_看着就特别乱人物也容.mp4",
+    "uses": 1
+  },
+  {
+    "path": "outputs/HappyWan口播/分句/014_而HappyWan这.mp4",
+    "uses": 2
+  },
+  {
+    "path": "outputs/HappyWan口播/分句/015_全能参考能一次最多塞.mp4",
+    "uses": 2
+  },
+  {
+    "path": "outputs/HappyWan口播/分句/016_图片视频音频都能混着.mp4",
+    "uses": 1
+  },
+  {
+    "path": "outputs/HappyWan口播/分句/017_比如开头小镇那场戏.mp4",
+    "uses": 1
+  },
+  {
+    "path": "outputs/HappyWan口播/分句/018_我把全小镇居民的形象.mp4",
+    "uses": 1
+  },
+  {
+    "path": "outputs/HappyWan口播/分句/019_在输入框里艾特给每个.mp4",
+    "uses": 2
+  },
+  {
+    "path": "outputs/HappyWan口播/分句/020_群演都有自己的事情做.mp4",
+    "uses": 1
+  },
+  {
+    "path": "outputs/HappyWan口播/分句/021_现在市面上大多数视频.mp4",
+    "uses": 1
+  },
+  {
+    "path": "outputs/HappyWan口播/分句/022_单次最长也就三十秒.mp4",
+    "uses": 1
+  },
+  {
+    "path": "outputs/HappyWan口播/分句/023_稍微长一点的对手戏情.mp4",
+    "uses": 1
+  },
+  {
+    "path": "outputs/HappyWan口播/分句/024_而HappyWan则.mp4",
+    "uses": 2
+  },
+  {
+    "path": "outputs/HappyWan口播/分句/025_这里我也有一个实践下.mp4",
+    "uses": 1
+  },
+  {
+    "path": "outputs/HappyWan口播/分句/026_生成长视频不需要输入.mp4",
+    "uses": 1
+  },
+  {
+    "path": "outputs/HappyWan口播/分句/027_因为HappyWan.mp4",
+    "uses": 1
+  },
+  {
+    "path": "outputs/HappyWan口播/分句/028_按一场戏写好时间线镜.mp4",
+    "uses": 2
+  },
+  {
+    "path": "outputs/HappyWan口播/分句/029_开头这一段就完全是它.mp4",
+    "uses": 1
+  },
+  {
+    "path": "outputs/HappyWan口播/分句/030_连带着中文对白和环境.mp4",
+    "uses": 1
+  },
+  {
+    "path": "outputs/HappyWan口播/分句/031_说实话现在AI的分镜.mp4",
+    "uses": 1
+  },
+  {
+    "path": "outputs/HappyWan口播/分句/033_如果是几秒的短镜头错.mp4",
+    "uses": 1
+  },
+  {
+    "path": "outputs/HappyWan口播/分句/034_切出来重新抽就行没问.mp4",
+    "uses": 2
+  },
+  {
+    "path": "outputs/HappyWan口播/分句/035_但AI如果出现一条长.mp4",
+    "uses": 1
+  },
+  {
+    "path": "outputs/HappyWan口播/分句/036_比如这里人物头顶的数.mp4",
+    "uses": 1
+  },
+  {
+    "path": "outputs/HappyWan口播/分句/037_真的是会超痛苦.mp4",
+    "uses": 1
+  },
+  {
+    "path": "outputs/HappyWan口播/分句/038_那现在就不用整条重抽.mp4",
+    "uses": 2
+  },
+  {
+    "path": "outputs/HappyWan口播/分句/039_直接用HappyWa.mp4",
+    "uses": 2
+  },
+  {
+    "path": "outputs/HappyWan口播/分句/040_把原片丢进去.mp4",
+    "uses": 2
+  },
+  {
+    "path": "outputs/HappyWan口播/分句/041_把漏掉的数字补上就行.mp4",
+    "uses": 2
+  },
+  {
+    "path": "outputs/HappyWan口播/分句/042_改完之后前后光影和原.mp4",
+    "uses": 1
+  },
+  {
+    "path": "outputs/HappyWan口播/分句/043_本期视频的提示词也都.mp4",
+    "uses": 1
+  },
+  {
+    "path": "outputs/HappyWan口播/分句/044_好了我是黄白专注于用.mp4",
+    "uses": 2
+  },
+  {
+    "path": "work/broll/sfx/01_破壁场记板.wav",
+    "uses": 1
+  },
+  {
+    "path": "work/broll/sfx/02_关键词弹出.wav",
+    "uses": 3
+  },
+  {
+    "path": "work/broll/sfx/03_报幕01_设定不穿帮.wav",
+    "uses": 1
+  },
+  {
+    "path": "work/broll/sfx/04_报幕02_情绪不断片.wav",
+    "uses": 1
+  },
+  {
+    "path": "work/broll/sfx/05_报幕03_细节能精修.wav",
+    "uses": 1
+  },
+  {
+    "path": "work/broll/sfx/08_修复前后切换.wav",
+    "uses": 1
+  },
+  {
+    "path": "work/broll/sfx/09_头顶数字1亮起.wav",
+    "uses": 1
+  },
+  {
+    "path": "work/broll/sfx/10_木椅拖地.wav",
+    "uses": 1
+  },
+  {
+    "path": "work/broll/v1/C02.mp4",
+    "uses": 2
+  },
+  {
+    "path": "work/pass3/edit/black.png",
+    "uses": 2
+  },
+  {
+    "path": "work/pass3/edit/border.png",
+    "uses": 1
+  },
+  {
+    "path": "work/pass3/edit/card1.png",
+    "uses": 1
+  },
+  {
+    "path": "work/pass3/edit/card2.png",
+    "uses": 1
+  },
+  {
+    "path": "work/pass3/edit/card3.png",
+    "uses": 1
+  },
+  {
+    "path": "work/pass3/edit/scroll0.png",
+    "uses": 1
+  },
+  {
+    "path": "work/pass3/edit/scroll1.png",
+    "uses": 1
+  },
+  {
+    "path": "work/pass3/edit/原声002.wav",
+    "uses": 1
+  },
+  {
+    "path": "work/pass3/edit/原声006.wav",
+    "uses": 1
+  },
+  {
+    "path": "work/pass3/edit/原声034.wav",
+    "uses": 1
+  },
+  {
+    "path": "work/pass3/edit/原声044.wav",
+    "uses": 1
+  },
+  {
+    "path": "work/pass3/glow/glow.png",
+    "uses": 3
+  },
+  {
+    "path": "work/pass3/grid/grid.mp4",
+    "uses": 1
+  },
+  {
+    "path": "work/pass3/grid/grid.wav",
+    "uses": 1
+  },
+  {
+    "path": "work/pass4/edit/card1.png",
+    "uses": 1
+  },
+  {
+    "path": "work/pass4/type/part1.png",
+    "uses": 1
+  },
+  {
+    "path": "work/pass4/type/part2.png",
+    "uses": 1
+  },
+  {
+    "path": "work/pass4/type/part3.png",
+    "uses": 1
+  },
+  {
+    "path": "work/pass4/type/title1.png",
+    "uses": 1
+  },
+  {
+    "path": "work/pass4/type/title2.png",
+    "uses": 1
+  },
+  {
+    "path": "work/pass4/type/title3.png",
+    "uses": 1
+  },
+  {
+    "path": "work/pass5/group/自我介绍横版.mp4",
+    "uses": 1
+  },
+  {
+    "path": "work/pass5/points/point1_off.png",
+    "uses": 1
+  },
+  {
+    "path": "work/pass5/points/point1_on.png",
+    "uses": 1
+  },
+  {
+    "path": "work/pass5/points/point2_off.png",
+    "uses": 2
+  },
+  {
+    "path": "work/pass5/points/point2_on.png",
+    "uses": 1
+  },
+  {
+    "path": "work/pass5/points/point3_off.png",
+    "uses": 1
+  },
+  {
+    "path": "work/pass5/points/point3_on.png",
+    "uses": 1
+  },
+  {
+    "path": "work/pass5/ui/A04.mp4",
+    "uses": 1
+  },
+  {
+    "path": "work/pass6/count/A01.mp4",
+    "uses": 1
+  },
+  {
+    "path": "work/pass6/sound/clips/0371_进入小镇片段.wav",
+    "uses": 1
+  },
+  {
+    "path": "work/pass6/sound/clips/0579_切入剧情回顾.wav",
+    "uses": 1
+  },
+  {
+    "path": "work/pass6/sound/clips/1219_作品飞入.wav",
+    "uses": 1
+  },
+  {
+    "path": "work/pass6/sound/clips/1237_自我介绍落位.wav",
+    "uses": 1
+  },
+  {
+    "path": "work/pass6/sound/clips/1342_文档展开.wav",
+    "uses": 1
+  },
+  {
+    "path": "work/pass6/sound/clips/1642_人物展示.wav",
+    "uses": 1
+  },
+  {
+    "path": "work/pass6/sound/clips/1951_进入模型对照.wav",
+    "uses": 1
+  },
+  {
+    "path": "work/pass6/sound/clips/2314_输入面板升起.wav",
+    "uses": 1
+  },
+  {
+    "path": "work/pass6/sound/clips/2338_卡片连续入场.wav",
+    "uses": 1
+  },
+  {
+    "path": "work/pass6/sound/clips/2363_场景提示词.wav",
+    "uses": 1
+  },
+  {
+    "path": "work/pass6/sound/clips/2431_素材加速计数.wav",
+    "uses": 1
+  },
+  {
+    "path": "work/pass6/sound/clips/2527_七十份亮起.wav",
+    "uses": 1
+  },
+  {
+    "path": "work/pass6/sound/clips/2597_紫色扫光.wav",
+    "uses": 1
+  },
+  {
+    "path": "work/pass6/sound/clips/2719_回到公交站.wav",
+    "uses": 1
+  },
+  {
+    "path": "work/pass6/sound/clips/2853_居民和场景入场.wav",
+    "uses": 1
+  },
+  {
+    "path": "work/pass6/sound/clips/2972_折叠素材.wav",
+    "uses": 1
+  },
+  {
+    "path": "work/pass6/sound/clips/3041_引用列表打开.wav",
+    "uses": 1
+  },
+  {
+    "path": "work/pass6/sound/clips/3072_选择少年.wav",
+    "uses": 1
+  },
+  {
+    "path": "work/pass6/sound/clips/3091_少年动作.wav",
+    "uses": 1
+  },
+  {
+    "path": "work/pass6/sound/clips/3135_引用风衣男.wav",
+    "uses": 1
+  },
+  {
+    "path": "work/pass6/sound/clips/3146_风衣男动作.wav",
+    "uses": 1
+  },
+  {
+    "path": "work/pass6/sound/clips/3188_小镇群演成片.wav",
+    "uses": 1
+  },
+  {
+    "path": "work/pass6/sound/clips/3970_展开时长面板.wav",
+    "uses": 1
+  },
+  {
+    "path": "work/pass6/sound/clips/4043_按住时长滑块.wav",
+    "uses": 1
+  },
+  {
+    "path": "work/pass6/sound/clips/4054_拖动时长.wav",
+    "uses": 1
+  },
+  {
+    "path": "work/pass6/sound/clips/4127_四十五秒到位.wav",
+    "uses": 1
+  },
+  {
+    "path": "work/pass6/sound/clips/4618_分段提示词1.wav",
+    "uses": 1
+  },
+  {
+    "path": "work/pass6/sound/clips/4670_分段提示词2.wav",
+    "uses": 1
+  },
+  {
+    "path": "work/pass6/sound/clips/4722_分段提示词3.wav",
+    "uses": 1
+  },
+  {
+    "path": "work/pass6/sound/clips/4820_展示长镜头.wav",
+    "uses": 1
+  },
+  {
+    "path": "work/pass6/sound/clips/5681_切换短镜头.wav",
+    "uses": 1
+  },
+  {
+    "path": "work/pass6/sound/clips/5977_长镜头示例.wav",
+    "uses": 1
+  },
+  {
+    "path": "work/pass6/sound/clips/6263_打开模式菜单.wav",
+    "uses": 1
+  },
+  {
+    "path": "work/pass6/sound/clips/6404_选择视频编辑.wav",
+    "uses": 1
+  },
+  {
+    "path": "work/pass6/sound/clips/6464_选择源视频.wav",
+    "uses": 1
+  },
+  {
+    "path": "work/pass6/sound/clips/6477_视频放入.wav",
+    "uses": 1
+  },
+  {
+    "path": "work/pass6/sound/clips/6529_修改提示词.wav",
+    "uses": 1
+  },
+  {
+    "path": "work/pass6/sound/clips/6571_保留原有光影.wav",
+    "uses": 1
+  },
+  {
+    "path": "work/pass6/sound/clips/6862_尾声文档.wav",
+    "uses": 1
+  },
+  {
+    "path": "work/pass6/tag/C02.png",
+    "uses": 3
+  },
+  {
+    "path": "work/pass6/ui/A03.mp4",
+    "uses": 1
+  },
+  {
+    "path": "work/pass6/ui/A05.mp4",
+    "uses": 1
+  },
+  {
+    "path": "work/pass6/ui/C03.mp4",
+    "uses": 1
+  }
+]

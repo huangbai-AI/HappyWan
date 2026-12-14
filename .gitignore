@@ -1,0 +1,13 @@
+.DS_Store
+__pycache__/
+*.pyc
+/work/
+/outputs/
+/film-source/assets/*
+!/film-source/assets/frames_v11/
+/film-source/build_cinema_v12s/
+*.mp4
+*.m4a
+*.wav
+*.zip
+/film-source/docs/happywan_v13/餐桌修改前原图.png

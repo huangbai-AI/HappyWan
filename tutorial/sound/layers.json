@@ -1,0 +1,1177 @@
+[
+  {
+    "frame": 371,
+    "time": 6.183333333333334,
+    "action": "进入小镇片段",
+    "parts": [
+      {
+        "at": 0,
+        "bank": "earshot",
+        "name": "slide/paper",
+        "speed": 1.55,
+        "gain": -2,
+        "pan": 0
+      },
+      {
+        "at": 0.068,
+        "bank": "lumina-sfx",
+        "name": "silk-match-cut",
+        "speed": 1.1,
+        "gain": 0,
+        "pan": 0
+      }
+    ],
+    "lufs": -29.6,
+    "peak": -18.22
+  },
+  {
+    "frame": 579,
+    "time": 9.65,
+    "action": "切入剧情回顾",
+    "parts": [
+      {
+        "at": 0,
+        "bank": "earshot",
+        "name": "slide/paper",
+        "speed": 1.55,
+        "gain": -2,
+        "pan": 0
+      },
+      {
+        "at": 0.068,
+        "bank": "lumina-sfx",
+        "name": "silk-match-cut",
+        "speed": 1.1,
+        "gain": 0,
+        "pan": 0
+      }
+    ],
+    "lufs": -29.6,
+    "peak": -18.22
+  },
+  {
+    "frame": 1219,
+    "time": 20.316666666666666,
+    "action": "作品飞入",
+    "parts": [
+      {
+        "at": 0,
+        "bank": "earshot",
+        "name": "slide/paper",
+        "speed": 1.55,
+        "gain": -2,
+        "pan": 0
+      },
+      {
+        "at": 0.068,
+        "bank": "lumina-sfx",
+        "name": "silk-match-cut",
+        "speed": 1.1,
+        "gain": 0,
+        "pan": 0
+      }
+    ],
+    "lufs": -29.6,
+    "peak": -18.22
+  },
+  {
+    "frame": 1237,
+    "time": 20.616666666666667,
+    "action": "自我介绍落位",
+    "parts": [
+      {
+        "at": 0,
+        "bank": "earshot",
+        "name": "pop/soft",
+        "speed": 1.14,
+        "gain": 0,
+        "pan": 0
+      },
+      {
+        "at": 0.012,
+        "bank": "earshot",
+        "name": "click/thock",
+        "speed": 1.1,
+        "gain": -4,
+        "pan": 0
+      }
+    ],
+    "lufs": -26.2,
+    "peak": -15.1
+  },
+  {
+    "frame": 1342,
+    "time": 22.366666666666667,
+    "action": "文档展开",
+    "parts": [
+      {
+        "at": 0,
+        "bank": "earshot",
+        "name": "swipe/paper",
+        "speed": 1.23,
+        "gain": 0,
+        "pan": 0
+      }
+    ],
+    "lufs": -28.0,
+    "peak": -16.56
+  },
+  {
+    "frame": 1642,
+    "time": 27.366666666666667,
+    "action": "人物展示",
+    "parts": [
+      {
+        "at": 0,
+        "bank": "earshot",
+        "name": "slide/paper",
+        "speed": 1.55,
+        "gain": -2,
+        "pan": 0
+      },
+      {
+        "at": 0.068,
+        "bank": "lumina-sfx",
+        "name": "silk-match-cut",
+        "speed": 1.1,
+        "gain": 0,
+        "pan": 0
+      }
+    ],
+    "lufs": -29.6,
+    "peak": -18.22
+  },
+  {
+    "frame": 1951,
+    "time": 32.516666666666666,
+    "action": "进入模型对照",
+    "parts": [
+      {
+        "at": 0,
+        "bank": "earshot",
+        "name": "slide/paper",
+        "speed": 1.55,
+        "gain": -2,
+        "pan": 0
+      },
+      {
+        "at": 0.068,
+        "bank": "lumina-sfx",
+        "name": "silk-match-cut",
+        "speed": 1.1,
+        "gain": 0,
+        "pan": 0
+      }
+    ],
+    "lufs": -29.6,
+    "peak": -18.22
+  },
+  {
+    "frame": 2314,
+    "time": 38.56666666666667,
+    "action": "输入面板升起",
+    "parts": [
+      {
+        "at": 0,
+        "bank": "earshot",
+        "name": "slide/panel",
+        "speed": 1.33,
+        "gain": 0,
+        "pan": 0
+      }
+    ],
+    "lufs": -27.5,
+    "peak": -15.26
+  },
+  {
+    "frame": 2338,
+    "time": 38.96666666666667,
+    "action": "卡片连续入场",
+    "parts": [
+      {
+        "at": 0.0,
+        "bank": "earshot",
+        "name": "paper/card",
+        "speed": 1.37,
+        "gain": 0,
+        "pan": -0.31
+      },
+      {
+        "at": 0.2467,
+        "bank": "earshot",
+        "name": "paper/card",
+        "speed": 1.421,
+        "gain": -1.3,
+        "pan": -0.2
+      },
+      {
+        "at": 0.4933,
+        "bank": "earshot",
+        "name": "paper/card",
+        "speed": 1.4720000000000002,
+        "gain": 0,
+        "pan": -0.09
+      },
+      {
+        "at": 0.74,
+        "bank": "earshot",
+        "name": "paper/card",
+        "speed": 1.5230000000000001,
+        "gain": -1.3,
+        "pan": 0.020000000000000018
+      },
+      {
+        "at": 0.9867,
+        "bank": "earshot",
+        "name": "paper/card",
+        "speed": 1.574,
+        "gain": 0,
+        "pan": 0.13
+      },
+      {
+        "at": 1.2333,
+        "bank": "earshot",
+        "name": "paper/card",
+        "speed": 1.625,
+        "gain": -1.3,
+        "pan": 0.24000000000000005
+      },
+      {
+        "at": 1.48,
+        "bank": "earshot",
+        "name": "paper/card",
+        "speed": 1.6760000000000002,
+        "gain": 0,
+        "pan": 0.35000000000000003
+      }
+    ],
+    "lufs": -28.2,
+    "peak": -15.76
+  },
+  {
+    "frame": 2363,
+    "time": 39.38333333333333,
+    "action": "场景提示词",
+    "parts": [
+      {
+        "at": 0,
+        "bank": "earshot",
+        "name": "type/run",
+        "speed": 1.08,
+        "gain": 0,
+        "pan": 0
+      },
+      {
+        "at": 0.008,
+        "bank": "earshot",
+        "name": "type/light",
+        "speed": 1.18,
+        "gain": -4,
+        "pan": 0
+      }
+    ],
+    "lufs": -30.0,
+    "peak": -12.76
+  },
+  {
+    "frame": 2431,
+    "time": 40.516666666666666,
+    "action": "素材加速计数",
+    "parts": [
+      {
+        "at": 0.0,
+        "bank": "earshot",
+        "name": "tick/soft",
+        "speed": 0.82,
+        "gain": 0,
+        "pan": 0.2
+      },
+      {
+        "at": 0.1611,
+        "bank": "earshot",
+        "name": "tick/soft",
+        "speed": 0.863,
+        "gain": -2,
+        "pan": 0.2
+      },
+      {
+        "at": 0.2804,
+        "bank": "earshot",
+        "name": "tick/soft",
+        "speed": 0.9059999999999999,
+        "gain": -2,
+        "pan": 0.2
+      },
+      {
+        "at": 0.3878,
+        "bank": "earshot",
+        "name": "tick/soft",
+        "speed": 0.949,
+        "gain": 0,
+        "pan": 0.2
+      },
+      {
+        "at": 0.4882,
+        "bank": "earshot",
+        "name": "tick/soft",
+        "speed": 0.992,
+        "gain": -2,
+        "pan": 0.2
+      },
+      {
+        "at": 0.5836,
+        "bank": "earshot",
+        "name": "tick/soft",
+        "speed": 1.035,
+        "gain": -2,
+        "pan": 0.2
+      },
+      {
+        "at": 0.6753,
+        "bank": "earshot",
+        "name": "tick/soft",
+        "speed": 1.0779999999999998,
+        "gain": 0,
+        "pan": 0.2
+      },
+      {
+        "at": 0.7639,
+        "bank": "earshot",
+        "name": "tick/soft",
+        "speed": 1.121,
+        "gain": -2,
+        "pan": 0.2
+      },
+      {
+        "at": 0.85,
+        "bank": "earshot",
+        "name": "tick/soft",
+        "speed": 1.164,
+        "gain": -2,
+        "pan": 0.2
+      },
+      {
+        "at": 0.934,
+        "bank": "earshot",
+        "name": "tick/soft",
+        "speed": 1.2069999999999999,
+        "gain": 0,
+        "pan": 0.2
+      },
+      {
+        "at": 1.0162,
+        "bank": "earshot",
+        "name": "tick/soft",
+        "speed": 1.25,
+        "gain": -2,
+        "pan": 0.2
+      },
+      {
+        "at": 1.0967,
+        "bank": "earshot",
+        "name": "tick/soft",
+        "speed": 1.293,
+        "gain": -2,
+        "pan": 0.2
+      },
+      {
+        "at": 1.1757,
+        "bank": "earshot",
+        "name": "tick/soft",
+        "speed": 1.3359999999999999,
+        "gain": 0,
+        "pan": 0.2
+      },
+      {
+        "at": 1.2535,
+        "bank": "earshot",
+        "name": "tick/soft",
+        "speed": 1.379,
+        "gain": -2,
+        "pan": 0.2
+      },
+      {
+        "at": 1.3301,
+        "bank": "earshot",
+        "name": "tick/soft",
+        "speed": 1.422,
+        "gain": -2,
+        "pan": 0.2
+      },
+      {
+        "at": 1.4055,
+        "bank": "earshot",
+        "name": "tick/soft",
+        "speed": 1.4649999999999999,
+        "gain": 0,
+        "pan": 0.2
+      },
+      {
+        "at": 1.48,
+        "bank": "earshot",
+        "name": "tick/soft",
+        "speed": 1.508,
+        "gain": -2,
+        "pan": 0.2
+      },
+      {
+        "at": 0,
+        "bank": "earshot",
+        "name": "swipe/paper",
+        "speed": 1.2,
+        "gain": -6,
+        "pan": 0.18
+      }
+    ],
+    "lufs": -28.7,
+    "peak": -16.66
+  },
+  {
+    "frame": 2527,
+    "time": 42.11666666666667,
+    "action": "七十份亮起",
+    "parts": [
+      {
+        "at": 0,
+        "bank": "earshot",
+        "name": "pop/soft",
+        "speed": 1.14,
+        "gain": 0,
+        "pan": 0
+      },
+      {
+        "at": 0.012,
+        "bank": "earshot",
+        "name": "click/thock",
+        "speed": 1.1,
+        "gain": -4,
+        "pan": 0
+      }
+    ],
+    "lufs": -26.2,
+    "peak": -15.1
+  },
+  {
+    "frame": 2597,
+    "time": 43.28333333333333,
+    "action": "紫色扫光",
+    "parts": [
+      {
+        "at": 0,
+        "bank": "earshot",
+        "name": "whoosh/sweep",
+        "speed": 0.65,
+        "gain": -1,
+        "pan": 0.19
+      },
+      {
+        "at": 0.29,
+        "bank": "earshot",
+        "name": "swipe/paper",
+        "speed": 0.78,
+        "gain": -1,
+        "pan": -0.15
+      }
+    ],
+    "lufs": -27.7,
+    "peak": -20.56
+  },
+  {
+    "frame": 2719,
+    "time": 45.31666666666667,
+    "action": "回到公交站",
+    "parts": [
+      {
+        "at": 0,
+        "bank": "earshot",
+        "name": "slide/paper",
+        "speed": 1.55,
+        "gain": -2,
+        "pan": 0
+      },
+      {
+        "at": 0.068,
+        "bank": "lumina-sfx",
+        "name": "silk-match-cut",
+        "speed": 1.1,
+        "gain": 0,
+        "pan": 0
+      }
+    ],
+    "lufs": -29.6,
+    "peak": -18.22
+  },
+  {
+    "frame": 2853,
+    "time": 47.55,
+    "action": "居民和场景入场",
+    "parts": [
+      {
+        "at": 0.0,
+        "bank": "earshot",
+        "name": "paper/card",
+        "speed": 1.37,
+        "gain": 0,
+        "pan": -0.31
+      },
+      {
+        "at": 0.386,
+        "bank": "earshot",
+        "name": "paper/card",
+        "speed": 1.421,
+        "gain": -1.3,
+        "pan": -0.2
+      },
+      {
+        "at": 0.7719,
+        "bank": "earshot",
+        "name": "paper/card",
+        "speed": 1.4720000000000002,
+        "gain": 0,
+        "pan": -0.09
+      },
+      {
+        "at": 1.1579,
+        "bank": "earshot",
+        "name": "paper/card",
+        "speed": 1.5230000000000001,
+        "gain": -1.3,
+        "pan": 0.020000000000000018
+      },
+      {
+        "at": 1.5439,
+        "bank": "earshot",
+        "name": "paper/card",
+        "speed": 1.574,
+        "gain": 0,
+        "pan": 0.13
+      }
+    ],
+    "lufs": -28.2,
+    "peak": -14.16
+  },
+  {
+    "frame": 2972,
+    "time": 49.53333333333333,
+    "action": "折叠素材",
+    "parts": [
+      {
+        "at": 0,
+        "bank": "earshot",
+        "name": "pop/soft",
+        "speed": 1.14,
+        "gain": 0,
+        "pan": 0
+      },
+      {
+        "at": 0.012,
+        "bank": "earshot",
+        "name": "click/thock",
+        "speed": 1.1,
+        "gain": -4,
+        "pan": 0
+      }
+    ],
+    "lufs": -26.2,
+    "peak": -15.1
+  },
+  {
+    "frame": 3041,
+    "time": 50.68333333333333,
+    "action": "引用列表打开",
+    "parts": [
+      {
+        "at": 0,
+        "bank": "earshot",
+        "name": "type/light",
+        "speed": 1.15,
+        "gain": 0,
+        "pan": 0
+      }
+    ],
+    "lufs": -29.0,
+    "peak": -14.86
+  },
+  {
+    "frame": 3072,
+    "time": 51.2,
+    "action": "选择少年",
+    "parts": [
+      {
+        "at": 0,
+        "bank": "earshot",
+        "name": "click/trackpad",
+        "speed": 1.1,
+        "gain": 0,
+        "pan": 0
+      },
+      {
+        "at": 0.018,
+        "bank": "earshot",
+        "name": "click/thock",
+        "speed": 1.03,
+        "gain": -5,
+        "pan": 0
+      }
+    ],
+    "lufs": -29.1,
+    "peak": -12.54
+  },
+  {
+    "frame": 3091,
+    "time": 51.516666666666666,
+    "action": "少年动作",
+    "parts": [
+      {
+        "at": 0,
+        "bank": "earshot",
+        "name": "type/run",
+        "speed": 1.08,
+        "gain": 0,
+        "pan": 0
+      },
+      {
+        "at": 0.008,
+        "bank": "earshot",
+        "name": "type/light",
+        "speed": 1.18,
+        "gain": -4,
+        "pan": 0
+      }
+    ],
+    "lufs": -30.0,
+    "peak": -14.06
+  },
+  {
+    "frame": 3135,
+    "time": 52.25,
+    "action": "引用风衣男",
+    "parts": [
+      {
+        "at": 0,
+        "bank": "earshot",
+        "name": "pop/soft",
+        "speed": 1.14,
+        "gain": 0,
+        "pan": 0
+      },
+      {
+        "at": 0.012,
+        "bank": "earshot",
+        "name": "click/thock",
+        "speed": 1.1,
+        "gain": -4,
+        "pan": 0
+      }
+    ],
+    "lufs": -26.2,
+    "peak": -15.1
+  },
+  {
+    "frame": 3146,
+    "time": 52.43333333333333,
+    "action": "风衣男动作",
+    "parts": [
+      {
+        "at": 0,
+        "bank": "earshot",
+        "name": "type/run",
+        "speed": 1.08,
+        "gain": 0,
+        "pan": 0
+      },
+      {
+        "at": 0.008,
+        "bank": "earshot",
+        "name": "type/light",
+        "speed": 1.18,
+        "gain": -4,
+        "pan": 0
+      }
+    ],
+    "lufs": -30.0,
+    "peak": -14.06
+  },
+  {
+    "frame": 3188,
+    "time": 53.13333333333333,
+    "action": "小镇群演成片",
+    "parts": [
+      {
+        "at": 0,
+        "bank": "earshot",
+        "name": "slide/paper",
+        "speed": 1.55,
+        "gain": -2,
+        "pan": 0
+      },
+      {
+        "at": 0.068,
+        "bank": "lumina-sfx",
+        "name": "silk-match-cut",
+        "speed": 1.1,
+        "gain": 0,
+        "pan": 0
+      }
+    ],
+    "lufs": -29.6,
+    "peak": -18.22
+  },
+  {
+    "frame": 3970,
+    "time": 66.16666666666667,
+    "action": "展开时长面板",
+    "parts": [
+      {
+        "at": 0,
+        "bank": "earshot",
+        "name": "click/trackpad",
+        "speed": 1.1,
+        "gain": 0,
+        "pan": 0
+      },
+      {
+        "at": 0.018,
+        "bank": "earshot",
+        "name": "click/thock",
+        "speed": 1.03,
+        "gain": -5,
+        "pan": 0
+      }
+    ],
+    "lufs": -29.1,
+    "peak": -12.54
+  },
+  {
+    "frame": 4043,
+    "time": 67.38333333333334,
+    "action": "按住时长滑块",
+    "parts": [
+      {
+        "at": 0,
+        "bank": "earshot",
+        "name": "click/trackpad",
+        "speed": 1.1,
+        "gain": 0,
+        "pan": 0
+      },
+      {
+        "at": 0.018,
+        "bank": "earshot",
+        "name": "click/thock",
+        "speed": 1.03,
+        "gain": -5,
+        "pan": 0
+      }
+    ],
+    "lufs": -29.1,
+    "peak": -12.54
+  },
+  {
+    "frame": 4054,
+    "time": 67.56666666666666,
+    "action": "拖动时长",
+    "parts": [
+      {
+        "at": 0,
+        "bank": "earshot",
+        "name": "tick/soft",
+        "speed": 0.95,
+        "gain": 0,
+        "pan": 0
+      },
+      {
+        "at": 0.225,
+        "bank": "earshot",
+        "name": "tick/soft",
+        "speed": 1.0,
+        "gain": 0,
+        "pan": 0
+      },
+      {
+        "at": 0.38,
+        "bank": "earshot",
+        "name": "tick/soft",
+        "speed": 1.05,
+        "gain": 0,
+        "pan": 0
+      },
+      {
+        "at": 0.524,
+        "bank": "earshot",
+        "name": "tick/soft",
+        "speed": 1.1,
+        "gain": 0,
+        "pan": 0
+      },
+      {
+        "at": 0.674,
+        "bank": "earshot",
+        "name": "tick/soft",
+        "speed": 1.15,
+        "gain": 0,
+        "pan": 0
+      },
+      {
+        "at": 0.824,
+        "bank": "earshot",
+        "name": "tick/soft",
+        "speed": 1.2,
+        "gain": 0,
+        "pan": 0
+      },
+      {
+        "at": 1.012,
+        "bank": "earshot",
+        "name": "tick/soft",
+        "speed": 1.25,
+        "gain": 0,
+        "pan": 0
+      }
+    ],
+    "lufs": -29.0,
+    "peak": -15.16
+  },
+  {
+    "frame": 4127,
+    "time": 68.78333333333333,
+    "action": "四十五秒到位",
+    "parts": [
+      {
+        "at": 0,
+        "bank": "earshot",
+        "name": "pop/soft",
+        "speed": 1.14,
+        "gain": 0,
+        "pan": 0
+      },
+      {
+        "at": 0.012,
+        "bank": "earshot",
+        "name": "click/thock",
+        "speed": 1.1,
+        "gain": -4,
+        "pan": 0
+      }
+    ],
+    "lufs": -26.2,
+    "peak": -15.1
+  },
+  {
+    "frame": 4618,
+    "time": 76.96666666666667,
+    "action": "分段提示词1",
+    "parts": [
+      {
+        "at": 0,
+        "bank": "earshot",
+        "name": "click/thock",
+        "speed": 1.0,
+        "gain": 0,
+        "pan": 0
+      },
+      {
+        "at": 0.085,
+        "bank": "earshot",
+        "name": "type/run",
+        "speed": 1.11,
+        "gain": -3,
+        "pan": 0
+      }
+    ],
+    "lufs": -29.6,
+    "peak": -11.76
+  },
+  {
+    "frame": 4670,
+    "time": 77.83333333333333,
+    "action": "分段提示词2",
+    "parts": [
+      {
+        "at": 0,
+        "bank": "earshot",
+        "name": "click/thock",
+        "speed": 1.06,
+        "gain": 0,
+        "pan": 0
+      },
+      {
+        "at": 0.085,
+        "bank": "earshot",
+        "name": "type/run",
+        "speed": 1.11,
+        "gain": -3,
+        "pan": 0
+      }
+    ],
+    "lufs": -29.6,
+    "peak": -11.66
+  },
+  {
+    "frame": 4722,
+    "time": 78.7,
+    "action": "分段提示词3",
+    "parts": [
+      {
+        "at": 0,
+        "bank": "earshot",
+        "name": "click/thock",
+        "speed": 1.12,
+        "gain": 0,
+        "pan": 0
+      },
+      {
+        "at": 0.085,
+        "bank": "earshot",
+        "name": "type/run",
+        "speed": 1.11,
+        "gain": -3,
+        "pan": 0
+      }
+    ],
+    "lufs": -29.6,
+    "peak": -11.66
+  },
+  {
+    "frame": 4820,
+    "time": 80.33333333333333,
+    "action": "展示长镜头",
+    "parts": [
+      {
+        "at": 0,
+        "bank": "earshot",
+        "name": "slide/paper",
+        "speed": 1.55,
+        "gain": -2,
+        "pan": 0
+      },
+      {
+        "at": 0.068,
+        "bank": "lumina-sfx",
+        "name": "silk-match-cut",
+        "speed": 1.1,
+        "gain": 0,
+        "pan": 0
+      }
+    ],
+    "lufs": -29.6,
+    "peak": -18.22
+  },
+  {
+    "frame": 5681,
+    "time": 94.68333333333334,
+    "action": "切换短镜头",
+    "parts": [
+      {
+        "at": 0,
+        "bank": "earshot",
+        "name": "slide/paper",
+        "speed": 1.55,
+        "gain": -2,
+        "pan": 0
+      },
+      {
+        "at": 0.068,
+        "bank": "lumina-sfx",
+        "name": "silk-match-cut",
+        "speed": 1.1,
+        "gain": 0,
+        "pan": 0
+      }
+    ],
+    "lufs": -29.6,
+    "peak": -18.22
+  },
+  {
+    "frame": 5977,
+    "time": 99.61666666666666,
+    "action": "长镜头示例",
+    "parts": [
+      {
+        "at": 0,
+        "bank": "earshot",
+        "name": "slide/paper",
+        "speed": 1.55,
+        "gain": -2,
+        "pan": 0
+      },
+      {
+        "at": 0.068,
+        "bank": "lumina-sfx",
+        "name": "silk-match-cut",
+        "speed": 1.1,
+        "gain": 0,
+        "pan": 0
+      }
+    ],
+    "lufs": -29.6,
+    "peak": -18.22
+  },
+  {
+    "frame": 6263,
+    "time": 104.38333333333334,
+    "action": "打开模式菜单",
+    "parts": [
+      {
+        "at": 0,
+        "bank": "earshot",
+        "name": "click/trackpad",
+        "speed": 1.1,
+        "gain": 0,
+        "pan": 0
+      },
+      {
+        "at": 0.018,
+        "bank": "earshot",
+        "name": "click/thock",
+        "speed": 1.03,
+        "gain": -5,
+        "pan": 0
+      }
+    ],
+    "lufs": -29.1,
+    "peak": -12.54
+  },
+  {
+    "frame": 6404,
+    "time": 106.73333333333333,
+    "action": "选择视频编辑",
+    "parts": [
+      {
+        "at": 0,
+        "bank": "earshot",
+        "name": "click/trackpad",
+        "speed": 1.1,
+        "gain": 0,
+        "pan": 0
+      },
+      {
+        "at": 0.018,
+        "bank": "earshot",
+        "name": "click/thock",
+        "speed": 1.03,
+        "gain": -5,
+        "pan": 0
+      }
+    ],
+    "lufs": -29.1,
+    "peak": -12.54
+  },
+  {
+    "frame": 6464,
+    "time": 107.73333333333333,
+    "action": "选择源视频",
+    "parts": [
+      {
+        "at": 0,
+        "bank": "earshot",
+        "name": "click/trackpad",
+        "speed": 1.1,
+        "gain": 0,
+        "pan": 0
+      },
+      {
+        "at": 0.018,
+        "bank": "earshot",
+        "name": "click/thock",
+        "speed": 1.03,
+        "gain": -5,
+        "pan": 0
+      }
+    ],
+    "lufs": -29.1,
+    "peak": -12.54
+  },
+  {
+    "frame": 6477,
+    "time": 107.95,
+    "action": "视频放入",
+    "parts": [
+      {
+        "at": 0,
+        "bank": "earshot",
+        "name": "pop/soft",
+        "speed": 1.14,
+        "gain": 0,
+        "pan": 0
+      },
+      {
+        "at": 0.012,
+        "bank": "earshot",
+        "name": "click/thock",
+        "speed": 1.1,
+        "gain": -4,
+        "pan": 0
+      }
+    ],
+    "lufs": -26.2,
+    "peak": -15.1
+  },
+  {
+    "frame": 6529,
+    "time": 108.81666666666666,
+    "action": "修改提示词",
+    "parts": [
+      {
+        "at": 0,
+        "bank": "earshot",
+        "name": "type/run",
+        "speed": 1.08,
+        "gain": 0,
+        "pan": 0
+      },
+      {
+        "at": 0.008,
+        "bank": "earshot",
+        "name": "type/light",
+        "speed": 1.18,
+        "gain": -4,
+        "pan": 0
+      }
+    ],
+    "lufs": -30.0,
+    "peak": -14.06
+  },
+  {
+    "frame": 6571,
+    "time": 109.51666666666667,
+    "action": "保留原有光影",
+    "parts": [
+      {
+        "at": 0,
+        "bank": "earshot",
+        "name": "type/run",
+        "speed": 1.08,
+        "gain": 0,
+        "pan": 0
+      },
+      {
+        "at": 0.008,
+        "bank": "earshot",
+        "name": "type/light",
+        "speed": 1.18,
+        "gain": -4,
+        "pan": 0
+      }
+    ],
+    "lufs": -30.0,
+    "peak": -14.06
+  },
+  {
+    "frame": 6862,
+    "time": 114.36666666666666,
+    "action": "尾声文档",
+    "parts": [
+      {
+        "at": 0,
+        "bank": "earshot",
+        "name": "swipe/paper",
+        "speed": 1.25,
+        "gain": 0,
+        "pan": 0
+      }
+    ],
+    "lufs": -28.4,
+    "peak": -16.86
+  }
+]

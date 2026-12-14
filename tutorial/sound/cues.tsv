@@ -1,0 +1,51 @@
+入点帧	出点帧（不含）	开始秒	结束秒	轨道	动作	音量倍数	来源	文件
+8	28	0.133333	0.466667	音效 01	01_破壁场记板	0.73	earshot · clapperboard/clap	work/broll/sfx/01_破壁场记板.wav
+371	383	6.183333	6.383333	配画动作	进入小镇片段	1	earshot · slide/paper + lumina-sfx · silk-match-cut	work/pass6/sound/clips/0371_进入小镇片段.wav
+579	591	9.65	9.85	配画动作	切入剧情回顾	1	earshot · slide/paper + lumina-sfx · silk-match-cut	work/pass6/sound/clips/0579_切入剧情回顾.wav
+1004	1022	16.733333	17.033333	音效 02	02_关键词弹出	1.56	earshot · pop/soft	work/broll/sfx/02_关键词弹出.wav
+1064	1082	17.733333	18.033333	音效 02	02_关键词弹出	1.56	earshot · pop/soft	work/broll/sfx/02_关键词弹出.wav
+1133	1151	18.883333	19.183333	音效 02	02_关键词弹出	1.56	earshot · pop/soft	work/broll/sfx/02_关键词弹出.wav
+1219	1231	20.316667	20.516667	配画动作	作品飞入	1	earshot · slide/paper + lumina-sfx · silk-match-cut	work/pass6/sound/clips/1219_作品飞入.wav
+1237	1249	20.616667	20.816667	配画动作	自我介绍落位	1	earshot · pop/soft + earshot · click/thock	work/pass6/sound/clips/1237_自我介绍落位.wav
+1342	1374	22.366667	22.9	配画动作	文档展开	1	earshot · swipe/paper	work/pass6/sound/clips/1342_文档展开.wav
+1562	1596	26.033333	26.6	音效 03	03_报幕01_设定不穿帮	1.12	earshot · swipe/paper	work/broll/sfx/03_报幕01_设定不穿帮.wav
+1642	1654	27.366667	27.566667	配画动作	人物展示	1	earshot · slide/paper + lumina-sfx · silk-match-cut	work/pass6/sound/clips/1642_人物展示.wav
+1951	1963	32.516667	32.716667	配画动作	进入模型对照	1	earshot · slide/paper + lumina-sfx · silk-match-cut	work/pass6/sound/clips/1951_进入模型对照.wav
+2314	2336	38.566667	38.933333	配画动作	输入面板升起	1	earshot · slide/panel	work/pass6/sound/clips/2314_输入面板升起.wav
+2338	2439	38.966667	40.65	配画动作	卡片连续入场	1	earshot · paper/card	work/pass6/sound/clips/2338_卡片连续入场.wav
+2363	2420	39.383333	40.333333	界面反馈	场景提示词	1	earshot · type/run + earshot · type/light	work/pass6/sound/clips/2363_场景提示词.wav
+2431	2522	40.516667	42.033333	界面反馈	素材加速计数	1	earshot · tick/soft + earshot · swipe/paper	work/pass6/sound/clips/2431_素材加速计数.wav
+2527	2539	42.116667	42.316667	配画动作	七十份亮起	1	earshot · pop/soft + earshot · click/thock	work/pass6/sound/clips/2527_七十份亮起.wav
+2597	2664	43.283333	44.4	配画动作	紫色扫光	1	earshot · whoosh/sweep + earshot · swipe/paper	work/pass6/sound/clips/2597_紫色扫光.wav
+2719	2731	45.316667	45.516667	配画动作	回到公交站	1	earshot · slide/paper + lumina-sfx · silk-match-cut	work/pass6/sound/clips/2719_回到公交站.wav
+2853	2958	47.55	49.3	配画动作	居民和场景入场	1	earshot · paper/card	work/pass6/sound/clips/2853_居民和场景入场.wav
+2972	2984	49.533333	49.733333	配画动作	折叠素材	1	earshot · pop/soft + earshot · click/thock	work/pass6/sound/clips/2972_折叠素材.wav
+3041	3053	50.683333	50.883333	配画动作	引用列表打开	1	earshot · type/light	work/pass6/sound/clips/3041_引用列表打开.wav
+3072	3091	51.2	51.516667	配画动作	选择少年	1	earshot · click/trackpad + earshot · click/thock	work/pass6/sound/clips/3072_选择少年.wav
+3091	3124	51.516667	52.066667	配画动作	少年动作	1	earshot · type/run + earshot · type/light	work/pass6/sound/clips/3091_少年动作.wav
+3135	3147	52.25	52.45	配画动作	引用风衣男	1	earshot · pop/soft + earshot · click/thock	work/pass6/sound/clips/3135_引用风衣男.wav
+3146	3178	52.433333	52.966667	界面反馈	风衣男动作	1	earshot · type/run + earshot · type/light	work/pass6/sound/clips/3146_风衣男动作.wav
+3188	3200	53.133333	53.333333	配画动作	小镇群演成片	1	earshot · slide/paper + lumina-sfx · silk-match-cut	work/pass6/sound/clips/3188_小镇群演成片.wav
+3414	3447	56.9	57.45	音效 04	04_报幕02_情绪不断片	1.12	earshot · swipe/paper	work/broll/sfx/04_报幕02_情绪不断片.wav
+3970	3989	66.166667	66.483333	配画动作	展开时长面板	1	earshot · click/trackpad + earshot · click/thock	work/pass6/sound/clips/3970_展开时长面板.wav
+4043	4062	67.383333	67.7	配画动作	按住时长滑块	1	earshot · click/trackpad + earshot · click/thock	work/pass6/sound/clips/4043_按住时长滑块.wav
+4054	4117	67.566667	68.616667	界面反馈	拖动时长	1	earshot · tick/soft	work/pass6/sound/clips/4054_拖动时长.wav
+4127	4139	68.783333	68.983333	配画动作	四十五秒到位	1	earshot · pop/soft + earshot · click/thock	work/pass6/sound/clips/4127_四十五秒到位.wav
+4342	4492	72.366667	74.866667	分镜提示音	grid	1.0	grid.py 合成	work/pass3/grid/grid.wav
+4618	4652	76.966667	77.533333	配画动作	分段提示词1	1	earshot · click/thock + earshot · type/run	work/pass6/sound/clips/4618_分段提示词1.wav
+4670	4704	77.833333	78.4	配画动作	分段提示词2	1	earshot · click/thock + earshot · type/run	work/pass6/sound/clips/4670_分段提示词2.wav
+4722	4756	78.7	79.266667	配画动作	分段提示词3	1	earshot · click/thock + earshot · type/run	work/pass6/sound/clips/4722_分段提示词3.wav
+4820	4832	80.333333	80.533333	配画动作	展示长镜头	1	earshot · slide/paper + lumina-sfx · silk-match-cut	work/pass6/sound/clips/4820_展示长镜头.wav
+5380	5415	89.666667	90.25	音效 05	05_报幕03_细节能精修	1.12	earshot · swipe/paper	work/broll/sfx/05_报幕03_细节能精修.wav
+5681	5693	94.683333	94.883333	配画动作	切换短镜头	1	earshot · slide/paper + lumina-sfx · silk-match-cut	work/pass6/sound/clips/5681_切换短镜头.wav
+5977	5989	99.616667	99.816667	配画动作	长镜头示例	1	earshot · slide/paper + lumina-sfx · silk-match-cut	work/pass6/sound/clips/5977_长镜头示例.wav
+6263	6282	104.383333	104.7	配画动作	打开模式菜单	1	earshot · click/trackpad + earshot · click/thock	work/pass6/sound/clips/6263_打开模式菜单.wav
+6404	6423	106.733333	107.05	配画动作	选择视频编辑	1	earshot · click/trackpad + earshot · click/thock	work/pass6/sound/clips/6404_选择视频编辑.wav
+6464	6483	107.733333	108.05	配画动作	选择源视频	1	earshot · click/trackpad + earshot · click/thock	work/pass6/sound/clips/6464_选择源视频.wav
+6477	6489	107.95	108.15	界面反馈	视频放入	1	earshot · pop/soft + earshot · click/thock	work/pass6/sound/clips/6477_视频放入.wav
+6529	6564	108.816667	109.4	配画动作	修改提示词	1	earshot · type/run + earshot · type/light	work/pass6/sound/clips/6529_修改提示词.wav
+6571	6607	109.516667	110.116667	配画动作	保留原有光影	1	earshot · type/run + earshot · type/light	work/pass6/sound/clips/6571_保留原有光影.wav
+6655	6679	110.916667	111.316667	音效 08	08_修复前后切换	1.49	earshot · paper/card	work/broll/sfx/08_修复前后切换.wav
+6862	6893	114.366667	114.883333	配画动作	尾声文档	1	earshot · swipe/paper	work/pass6/sound/clips/6862_尾声文档.wav
+7301	7322	121.683333	122.033333	音效 09	09_头顶数字1亮起	1.32	项目留存 lamp.wav，原始授权未核	work/broll/sfx/09_头顶数字1亮起.wav
+7358	7443	122.633333	124.05	音效 10	10_木椅拖地	0.96	电影工程 SFX06 · Seed Audio 1.5	work/broll/sfx/10_木椅拖地.wav
