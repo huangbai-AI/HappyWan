@@ -10,12 +10,19 @@
 <body class="watching">
 <header class="topbar"><h1>友善小镇</h1>
 <nav class="tabs" aria-label="审片">
-<a href="index.html#film" aria-current="page">第十一版成片</a>
-<a href="static13.html">第十三版静态分镜</a>
+<a href="index.html#film" aria-current="page">动态审阅</a>
+<a href="static13.html">静态审阅</a>
 <a href="v13.html">逐镜审阅</a>
 <a href="prompts.html#video/001">提示词与素材</a>
 <a href="prompts.html#assets/cast">素材图</a>
+<a href="prompts.html#static">静态分镜</a>
+<a href="prompts.html#film">动态成片</a>
+<a href="prompts.html#bgm">BGM</a>
 </nav></header>
+<script>
+if(window!==window.top && new URLSearchParams(location.search).get("embed")==="1")
+ document.querySelector(".topbar").style.display="none";
+</script>
 <div class="workspace"><aside><p>场次 <span>时间</span></p><nav id="scene-nav"></nav></aside><main class="main-wrap">
 <section id="film-view" aria-label="成片审阅">
         <p id="film-error" role="alert">正在读取成片…</p>
@@ -23,6 +30,11 @@
           <div class="screen-column">
             <header class="film-bar">
               <h2 id="film-title"></h2>
+              <select data-score aria-label="选择动态版配乐">
+                <option value="3">新片头配乐</option>
+                <option value="2">配乐二版</option>
+                <option value="original">原版配乐</option>
+              </select>
               <a id="shot-prompt" href="prompts.html#shot/1" target="_blank" rel="noopener">本镜提示词 ↗</a>
               <a id="film-source" target="_blank" rel="noopener"></a>
             </header>
@@ -62,6 +74,24 @@
   </div>
 
 <script src="film-11.js"></script>
+<script>
+(() => {
+  const query = new URLSearchParams(location.search);
+  const requested = query.get("score");
+  const score = ["2","original"].includes(requested) ? requested : "3";
+  const select = document.querySelector("[data-score]");
+  select.value = score;
+  if (score !== "original") {
+    window.reviewFilm.video = "build_cinema_v11/score"+score+"/film.mp4";
+    window.reviewFilm.version += "-score"+score;
+  }
+  select.hidden = window !== window.top && query.get("embed") === "1";
+  select.onchange = () => {
+    const t = document.getElementById("film-player").currentTime;
+    location.href = "index.html?score=" + select.value + "#film/t/" + t.toFixed(5);
+  };
+})();
+</script>
 <script src="film-store.js"></script>
 <script src="film.js"></script>
 <script>const bar=document.querySelector('.topbar');const fitBar=()=>document.documentElement.style.setProperty('--topbar-h',bar.offsetHeight+'px'); fitBar(); new ResizeObserver(fitBar).observe(bar); const openFilm=()=>filmReview.open(Number(location.hash.split("/")[2])); addEventListener("hashchange",openFilm); openFilm();</script>

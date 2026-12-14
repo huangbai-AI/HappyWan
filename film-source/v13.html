@@ -8,6 +8,18 @@
   <script defer src="film-store.js"></script>
   <script defer src="v13-board.js"></script>
   <script defer src="v13.js"></script>
+<style>
+    @media(min-width:721px) and (max-width:920px){
+      #bar{gap:10px;padding:0 12px;font-size:14px}
+      #bar h1{font-size:22px}
+      #bar nav{gap:10px;font-size:13px}
+    }
+    @media(max-width:540px){
+      :root{--bar:104px}
+      #bar nav{display:grid;grid-template-columns:auto auto auto auto;gap:0 4px;text-align:center}
+      #bar nav a{padding:4px 0;font-size:clamp(11px,3.3vw,13px);white-space:nowrap}
+    }
+  </style>
 </head>
 <body>
   <header id="bar">
@@ -17,8 +29,9 @@
       <a href="assets/scenes_v13/places.png" target="_blank" rel="noopener">场景图</a>
       <a href="prompts.html#shot/1">提示词与素材</a>
 <a href="prompts.html#assets/cast">素材图</a>
-      <a href="index.html#film">动态成片</a>
-      <a href="static13.html">静态分镜</a>
+      <a href="prompts.html#film">动态成片</a>
+      <a href="prompts.html#static">静态分镜</a>
+      <a href="prompts.html#bgm">BGM</a>
     </nav>
   </header>
   <div class="layout">

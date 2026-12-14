@@ -6,9 +6,10 @@
 
 | 工作台 | 解压后打开 |
 | --- | --- |
-| 《友善小镇》动态成片与静态分镜 | `film-source/index.html`，顶部可切换版本 |
+| 《友善小镇》动态成片、静态分镜、纯配乐 | `film-source/prompts.html`，顶部切换版本和 BGM |
+| 审阅不同配乐的动态短片 | `film-source/index.html`，默认新片头，可切换原版和配乐二版 |
 | 第十三版 145 镜逐镜审阅 | `film-source/v13.html` |
-| 19 条生成原片、148 镜对照、提示词与输入素材 | `film-source/prompts.html` |
+| 19 条生成原片、148 镜对照、提示词与输入素材 | `film-source/prompts.html` → 视频提示词与素材 |
 | 33 组生图提示词和参考图 | `film-source/generation.html` |
 | HappyWan 六剪、分镜表和净口播 | `tutorial/review/index.html` |
 
@@ -19,7 +20,7 @@
 | 想看什么 | 版本与时长 | 下载视频 | 制作记录 |
 | --- | --- | --- | --- |
 | 最新故事和镜头安排 | 第十三版静态分镜 · 06:58.04 | [1440 × 1080](https://github.com/huangbai-AI/HappyWan/releases/download/v2026.12.14/storyboard-v13.mp4) | [145 镜逐镜台本](film/第十三版分镜.md) |
-| 已经拍成的动态短片 | 第十一版 · 06:25.58 | [640 × 480](https://github.com/huangbai-AI/HappyWan/releases/download/v2026.12.14/film-v11.mp4) | [生成与剪辑记录](film-source/docs/happywan_v11/实投/实际生成与剪辑.md) |
+| 已经拍成的动态短片 | 第十一版 · 06:25.58 | [新片头配乐版](https://raw.githubusercontent.com/huangbai-AI/HappyWan/main/film-source/build_cinema_v11/score3/film.mp4) · [原版](https://github.com/huangbai-AI/HappyWan/releases/download/v2026.12.14/film-v11.mp4) | [生成与剪辑记录](film-source/docs/happywan_v11/实投/实际生成与剪辑.md) |
 | 后半段拍摄教程 | 第六剪 · 02:04.12 | [剪映高清导出](https://github.com/huangbai-AI/HappyWan/releases/download/v2026.12.14/tutorial-six-2k.mp4) · [轻量审片](https://github.com/huangbai-AI/HappyWan/releases/download/v2026.12.14/tutorial-six-review.mp4) | [口播与章节](tutorial/口播稿.md) |
 
 两部分独立审阅。第十三版还在确认分镜和角色造型，动态镜头保留第十一版。六剪从“嘿嘿，别怕”开始，时间从零算起。历史附件里的二剪合片保留当时的版本，最新两段尚未合片。

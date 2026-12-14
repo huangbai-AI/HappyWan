@@ -101,3 +101,7 @@
 #film-text{resize:vertical}
 #film-error{color:var(--accent)}
 @media(max-width:740px){.topbar h1,#film-source{display:none}.topbar .tabs a{font-size:12px;padding:7px 4px}.topbar .tabs{gap:3px;flex-wrap:wrap;justify-content:center}.topbar{height:auto;padding:5px 0;justify-content:center}}
+[data-score]{background:#222;color:var(--accent);font:inherit;font-size:12px;border:1px solid #555;border-radius:5px;padding:4px}
+.topbar .tabs{gap:clamp(8px,1.5vw,22px);flex-wrap:wrap}
+@media(max-width:1130px){.topbar h1{display:none}.topbar{height:auto;min-height:42px;justify-content:center}.topbar .tabs{gap:4px 12px;justify-content:center}.topbar .tabs a{padding:7px 1px}}
+@media(max-width:580px){.topbar .tabs{display:grid;grid-template-columns:repeat(4,auto);gap:1px 14px}.topbar .tabs a{font-size:12px;padding:4px 0}}

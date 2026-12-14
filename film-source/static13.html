@@ -10,12 +10,19 @@
 <body class="watching">
 <header class="topbar"><h1>友善小镇</h1>
 <nav class="tabs" aria-label="审片">
-<a href="index.html#film">第十一版成片</a>
-<a href="static13.html" aria-current="page">第十三版静态分镜</a>
+<a href="index.html#film">动态审阅</a>
+<a href="static13.html" aria-current="page">静态审阅</a>
 <a href="v13.html">逐镜审阅</a>
 <a href="prompts.html#shot/1">提示词与素材</a>
 <a href="prompts.html#assets/cast">素材图</a>
+<a href="prompts.html#static">静态分镜</a>
+<a href="prompts.html#film">动态成片</a>
+<a href="prompts.html#bgm">BGM</a>
 </nav></header>
+<script>
+if(window!==window.top && new URLSearchParams(location.search).get("embed")==="1")
+ document.querySelector(".topbar").style.display="none";
+</script>
 <div class="workspace"><aside><p>场次 <span>时间</span></p><nav id="scene-nav"></nav></aside><main class="main-wrap">
 <section id="film-view" aria-label="成片审阅">
         <p id="film-error" role="alert">正在读取成片…</p>

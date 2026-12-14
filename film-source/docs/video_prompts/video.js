@@ -48,7 +48,7 @@ function jump(root,label,url,cls='caption'){
 function copyBtn(node,title,str){
  const b=add(node,'button',title,'copy');b.onclick=()=>copy(b,str);return b;
 }
-const offline=false; // 同目录带有分镜片与动态成片，可直接跳转。
+const offline=location.protocol==='file:';
 const batchURL=g=>'#S'+g.id;
 const retakeNames={'01-2':'窗外与回头','03-2':'走廊','07-2':'广场反打','07-3':'人群与母子','14-2':'暗影的笑'};
 const titleOf=g=>retakeNames[g.id]?'补拍 · '+retakeNames[g.id]:g.title;
@@ -122,7 +122,7 @@ function makeRow(root,g,r,selected,shotID){
  const body=add(row,'div');
  if(selected&&shotID){
   const msg=add(body,'div','第十三版镜 '+pad(shotID)+' 对应的历史记录，内容可能有变化。','cross');
-  if(!offline)jump(msg,' 查看新版 ↗','static13.html#film/t/'+(shots13[shotID].start+.01).toFixed(4),'gold');
+  link(msg,' 查看新版 →','#static/t/'+(shots13[shotID].start+.01).toFixed(4),false,'gold');
  }
  const bar=add(body,'div','','bar rowhead');
  add(link(bar,'','#video/'+r.name),'b',r.label);
@@ -135,8 +135,7 @@ function makeRow(root,g,r,selected,shotID){
  if(!r.used.length)add(status,'span','首拍画面未采用');
  for(const [a,b] of r.used){
   const label='成片 '+time(a)+' – '+time(b);
-  if(offline)add(status,'span',label);
-  else jump(status,label+' ↗','index.html#film/t/'+((a+.1)/24).toFixed(5),'small');
+  link(status,label+' →','#film/t/'+((a+.1)/24).toFixed(5),false,'small');
  }
  const pair=get(paired[r.name]);
  if(pair)link(status,(r.name.includes('_')?'查看首拍 ':'查看')+pair.label+' →',pair.url,false,'gold');
@@ -207,20 +206,143 @@ function showGallery(key){
  document.title='友善小镇 · '+categories[cat]+'素材图';
  window.scrollTo(0,0);
 }
-function switchView(type,key){
- const library=type==='assets';
- $('#wrap').hidden=library;
- gallery.hidden=!library;
- for(const tab of [recordTab,pictureTab]){
-  if((tab===pictureTab)===library)tab.setAttribute('aria-current','page');
-  else tab.removeAttribute('aria-current');
+const views={film:$('#movie'),static:$('#still'),bgm:$('#bgm'),assets:gallery,records:$('#wrap')};
+const tabs={film:$('#movie-tab'),static:$('#still-tab'),bgm:$('#bgm-tab'),assets:pictureTab,records:recordTab};
+const media=window.movieRecords.media||{
+ film:'build_cinema_v11/score3/film.mp4',static:'build_cinema_v13s/film.mp4',
+ preview:'build_cinema_v11/score3/preview.mp4',opening:'build_cinema_v11/score3/opening.wav'
+};
+// 对照两版的场次、动作和共有台词。顺序不同或增删的台词在相邻锚点间估算。
+const syncPairs=[
+ [0,0],[10.3,10],[16.83,17.9],[24,25],[668/24,691/24],[33.3,34.9],[43.7,43.5],
+ [47.9,46.1],[1223/24,1239/24],[57.3,57.6],[1477/24,1534/24],[69.5,73.7],[76.3,80.5],
+ [84.8,88.8],[91.6,96.4],[2262/24,2390/24],[2599/24,2737/24],[110.9,114.7],[117.5,126.5],
+ [131,146.8],[133.5,150.5],[3342/24,3781/24],[142.9,158.2],[151,169.9],[153.5,176.1],
+ [160.8,183.7],[163.7,188.4],[168.3,191.3],[175.8,203.1],[179,206],[182.9,211],
+ [4466/24,5127/24],[196.4,223.2],[210.4,237],[212.9,239.7],[216.1,242.5],
+ [226.7,251.8],[232.8,259.5],[243.8,270.7],[6004/24,6704/24],[252.8,282.8],[258.8,286.3],
+ [6615/24,7393/24],[282.3,311.9],[285.6,315.5],[290.7,321.5],[300.7,331.7],
+ [7429/24,8240/24],[330.7,362.9],[337,368.4],[339.9,370.8],[341.2,372.8],
+ [8210/24,8994/24],[347,377.6],[377.54,410],[9143/24,9922/24],[9254/24,10033/24]
+];
+function mapped(t,from,to){
+ if(from===to)return t;
+ const i=from==='film'?0:1,j=1-i;
+ for(let n=1;n<syncPairs.length;n++){
+  const a=syncPairs[n-1],b=syncPairs[n];
+  if(t<=b[i])return a[j]+(t-a[i])*(b[j]-a[j])/(b[i]-a[i]);
  }
- if(library)showGallery(key);
- else recordTab.href=location.hash||'#S01';
- return library;
+ return syncPairs.at(-1)[j];
+}
+const titles={film:'第十一版动态成片 · 新片头配乐',static:'第十三版静态分镜',bgm:'BGM · 纯配乐'};
+let activeView,track='film',lastVersion='film',lastTime=0;
+function player(view){
+ const root=views[view];
+ return root?.querySelector('iframe')?.contentDocument?.querySelector('#film-player')||root?.querySelector('video,audio');
+}
+function seekTo(el,t){
+ if(!el)return;
+ const move=()=>{el.currentTime=Math.min(el.duration,Math.max(t,0))};
+ if(el.readyState)move();
+ else el.addEventListener('loadedmetadata',move,{once:true});
+}
+function showMovie(view,t){
+ const root=views[view];
+ if(!root.firstElementChild){
+  if(offline){
+   add(root,'h1',titles[view]);
+   const video=add(root,'video');
+   video.controls=true;video.playsInline=true;
+   video.src=media[view];
+  }else{
+   const review=add(root,'iframe');
+   review.title='友善小镇 · '+titles[view];
+   review.allowFullscreen=true;
+   review.src=(view==='film'?'index.html?embed=1&score=3':'static13.html?embed=1')+'#film/t/'+t.toFixed(5);
+   return;
+  }
+ }
+ seekTo(player(view),t);
+}
+const musicCues=[
+ ['小镇的规则',0,0],['片名与食堂',24,25],['走廊',44.5,45.7],['最后一颗肉丸',60,63.7],
+ ['窗户另一边',86.85,90.75],['窗外的脚步',123.9,140.8],['广场',138.65,156.6],
+ ['两个人的晴天',186.58,214.105],['妈妈的面具',268.96,299.08],
+ ['妈妈归零',300.04,330.9167],['空街',319.94,350.8],['留给谁的位置',352.342,384.86]
+];
+function showMusic(version,t){
+ const root=views.bgm;
+ root.replaceChildren();
+ track=version;
+ const h=add(root,'div','','bar');
+ add(h,'h1','纯配乐');
+ const picker=add(h,'nav'); picker.ariaLabel='选择配乐版本';
+ const a=add(root,'audio');a.controls=true;a.preload='metadata';
+ for(const [key,title] of [['film','动态版 · 06:25'],['static','静态版 · 06:58']]){
+  const b=add(picker,'button',title);
+  b.setAttribute('aria-pressed',key===track);
+  b.onclick=()=>{
+   if(track===key)return;
+   a.pause();showMusic(key,mapped(a.currentTime,track,key));
+  };
+ }
+ a.src=(track==='film'?'build_cinema_v11/score3/dynamic.mp4':'build_cinema_v11/score2/static.mp4');
+ seekTo(a,t);
+ const row=add(root,'div','','bar');
+ if(track==='static')add(row,'span','保留片中留白，点曲名可直接试听。');
+ if(track==='film'){
+  const preview=jump(row,'新片头试听 · 含对白 ↗',media.preview,'gold');
+  preview.onclick=()=>a.pause();
+  const opening=link(row,'下载片头 24 秒 ↓',media.opening,false,'gold');
+  opening.download='友善小镇-片头纯配乐.wav';
+ }
+ const download=link(row,'下载全曲 ↓','#bgm',false,'gold');
+ window.bindScoreDownload(download,track);
+ download.download='友善小镇-'+(track==='film'?'动态':'静态')+'版纯配乐.wav';
+ const list=add(root,'div','','cueList');
+ const col=track==='film'?1:2;
+ for(const cue of musicCues){
+  const b=add(list,'button');
+  add(b,'span',time(cue[col]*24).slice(0,5));add(b,'strong',cue[0]);
+  b.onclick=()=>{a.currentTime=cue[col];a.play().catch(()=>{})};
+ }
+ a.ontimeupdate=()=>{
+  const current=musicCues.findLastIndex(c=>a.currentTime>=c[col]);
+  const gaps=track==='film'?[[11.34,14.0],[41.76,44.5],[137.7,138.65],[250.167,268.96],[285.42,300.04],[336.14,352.342],[380.958,386]]:
+    [[11.37,17.95],[42.76,45.7],[154.6,156.6],[279.333,299.08],[315.46,330.916],[366.98,384.86],[413.416,419]];
+  const silent=gaps.some(([s,e])=>s<=a.currentTime&&a.currentTime<e);
+  [...list.children].forEach((b,i)=>b.classList.toggle('playing',current===i&&!silent));
+ };
+}
+function switchView(type,key){
+ const view=Object.hasOwn(titles,type)||type==='assets'?type:'records';
+ if(Object.hasOwn(titles,activeView)){
+  const old=player(activeView);
+  old?.pause();
+  if(old?.readyState){lastVersion=activeView==='bgm'?track:activeView;lastTime=old.currentTime}
+ }
+ activeView=view;
+ for(const [id,root] of Object.entries(views)){
+  root.hidden=id!==view;
+  if(id===view)tabs[id].setAttribute('aria-current','page');
+  else tabs[id].removeAttribute('aria-current');
+ }
+ if(view==='assets')showGallery(key);
+ else if(view==='records')recordTab.href=location.hash||'#S01';
+ else {
+  prev=next=null;
+  document.title='友善小镇 · '+titles[view];
+  if(view==='bgm')showMusic(lastVersion,lastTime);
+  else {
+   const start=key==='t'?Number(location.hash.split('/')[2]):NaN;
+   showMovie(view,Number.isFinite(start)?start:mapped(lastTime,lastVersion,view));
+  }
+  window.scrollTo(0,0);
+ }
+ return view!=='records';
 }
 function draw(){
- const [type,key]=location.hash.slice(1).split('/');
+ const [type,key]=(location.hash.slice(1)||'film').split('/');
  const id=type==='shot'?Number(key):0;
  const shot=shots13[id];
  const selected=shot?(shot.orig?get(pad(shot.orig)):null):type==='video'?get(key):null;
@@ -244,7 +366,7 @@ function draw(){
   add(head,'span','第十三版');head.append('镜 '+pad(id));
   add(parts,'p','这是新版新增分镜，尚未生成动态视频，没有对应的实投记录。');
   add(parts,'p',shot.desc,'body');add(parts,'p',[shot.line,shot.sound].filter(Boolean).join('\n'),'note');
-  if(!offline)jump(parts,'看新版分镜 ↗','static13.html#film/t/'+(shot.start+.01).toFixed(4),'gold');
+  link(parts,'看新版分镜 →','#static/t/'+(shot.start+.01).toFixed(4),false,'gold');
   const line=add(parts,'div','','strip');
   for(const v of groups.filter(v=>v.scenes.includes(shot.scene)))link(line,'S'+v.id+' '+titleOf(v),batchURL(v));
  }else{

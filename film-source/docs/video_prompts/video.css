@@ -129,3 +129,31 @@ article figure{position:sticky;top:62px;align-self:start}
  .assetTiles figcaption{font-size:13px}
  .usedIn a{padding:5px 8px}
 }
+
+body:has(.viewer:not([hidden])){display:flex;flex-direction:column;height:100dvh}
+body:has(.viewer:not([hidden]))>header{flex:none}
+.viewer{flex:1;min-height:0}
+.viewer iframe{display:block;width:100%;height:100%;border:0}
+.viewer h1{text-align:center;font-size:17px;line-height:52px}
+.viewer video{display:block;width:100%;height:calc(100% - 52px);object-fit:contain;background:#000}
+#bgm{max-width:860px;padding:32px 24px;margin:auto}
+#bgm nav{display:flex;gap:6px}
+#bgm nav button{padding:6px 12px;color:var(--muted);border-radius:6px;font-size:14px}
+#bgm nav button[aria-pressed=true]{background:#332c22;color:var(--gold)}
+#bgm audio{display:block;width:100%;height:48px;margin:22px 0 12px}
+#bgm .bar span,#bgm .bar a{font-size:13px}
+#bgm .bar span,.cueList span{color:var(--muted)}
+.cueList{margin-top:18px;border-block:1px solid var(--line)}
+.cueList button{display:flex;align-items:center;gap:24px;text-align:left;width:100%;padding:11px 14px}
+.cueList button+button{border-top:1px solid var(--line)}
+.cueList strong{font-weight:500}
+.cueList span{font-size:13px}
+.cueList .playing,.cueList .playing span{background:#26231f;color:var(--gold)}
+@media(max-width:760px){
+ #modes{gap:9px;font-size:13px;justify-content:space-between}
+ #modes a{white-space:nowrap;padding:0}
+ #bgm{padding:20px 14px}
+ #bgm nav button{font-size:13px;padding:5px 7px}
+ #bgm .bar span,#bgm .bar a{font-size:12px}
+}
+@media(max-width:370px){#modes{font-size:11.5px;gap:4px}}
